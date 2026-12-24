@@ -1,437 +1,7 @@
 {
- "updated_at": "2026-12-24T11:05:11.422Z",
+ "updated_at": "2026-12-24T19:43:56.128Z",
  "source": "https://xmltvfr.fr/xmltv/xmltv.zip",
  "matches": [
-  {
-   "id": "PickxPlusSports1F.be|2026-12-24T08:55:00.000Z|Bayern Munich|Inter Milan",
-   "home": "Bayern Munich",
-   "away": "Inter Milan",
-   "channel": "PickxPlusSports1F.be",
-   "start": "2026-12-24T08:55:00.000Z",
-   "competition": "Ligue des champions",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "PickxPlusSports1N.be|2026-12-24T08:55:00.000Z|Bayern München|Inter Milan",
-   "home": "Bayern München",
-   "away": "Inter Milan",
-   "channel": "PickxPlusSports1N.be",
-   "start": "2026-12-24T08:55:00.000Z",
-   "competition": "Ligue des champions",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "Ligue 1+|2026-12-24T08:58:00.000Z|Ligue 3 | Rouen|La Roche VF",
-   "home": "Ligue 3 | Rouen",
-   "away": "La Roche VF",
-   "channel": "Ligue 1+",
-   "start": "2026-12-24T08:58:00.000Z",
-   "competition": null,
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "beIN SPORTS 2|2026-12-24T09:00:00.000Z|Bundesliga | Bayer Leverkusen|Eintracht Francfort",
-   "home": "Bundesliga | Bayer Leverkusen",
-   "away": "Eintracht Francfort",
-   "channel": "beIN SPORTS 2",
-   "start": "2026-12-24T09:00:00.000Z",
-   "competition": "Bundesliga",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "Canal+ Foot|2026-12-24T09:23:00.000Z|Premier League | Manchester City|Hull City",
-   "home": "Premier League | Manchester City",
-   "away": "Hull City",
-   "channel": "Canal+ Foot",
-   "start": "2026-12-24T09:23:00.000Z",
-   "competition": "Premier League",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "Evenements Sports 4K UHD|2026-12-24T09:23:00.000Z|Manchester City|Hull City",
-   "home": "Manchester City",
-   "away": "Hull City",
-   "channel": "Evenements Sports 4K UHD",
-   "start": "2026-12-24T09:23:00.000Z",
-   "competition": "Premier League",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "ElevenProL1|2026-12-24T09:40:00.000Z|STVV|Courtai",
-   "home": "STVV",
-   "away": "Courtai",
-   "channel": "ElevenProL1",
-   "start": "2026-12-24T09:40:00.000Z",
-   "competition": null,
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "beIN SPORTS 1|2026-12-24T09:45:00.000Z|Coupe de France | Nice|Toulouse",
-   "home": "Coupe de France | Nice",
-   "away": "Toulouse",
-   "channel": "beIN SPORTS 1",
-   "start": "2026-12-24T09:45:00.000Z",
-   "competition": null,
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "OLPLAY|2026-12-24T10:00:00.000Z|Championnat de France U17 | FC Chalon|OL",
-   "home": "Championnat de France U17 | FC Chalon",
-   "away": "OL",
-   "channel": "OLPLAY",
-   "start": "2026-12-24T10:00:00.000Z",
-   "competition": null,
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "PickxPlusSports1F.be|2026-12-24T10:55:00.000Z|Paris Saint-Germain|FC Barcelona",
-   "home": "Paris Saint-Germain",
-   "away": "FC Barcelona",
-   "channel": "PickxPlusSports1F.be",
-   "start": "2026-12-24T10:55:00.000Z",
-   "competition": "Ligue des champions",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "PickxPlusSports1N.be|2026-12-24T10:55:00.000Z|Paris Saint-Germain|FC Barcelona",
-   "home": "Paris Saint-Germain",
-   "away": "FC Barcelona",
-   "channel": "PickxPlusSports1N.be",
-   "start": "2026-12-24T10:55:00.000Z",
-   "competition": "Ligue des champions",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "Ligue 1+|2026-12-24T11:00:00.000Z|Ligue 3 | Quevilly Rouen|Aubagne",
-   "home": "Ligue 3 | Quevilly Rouen",
-   "away": "Aubagne",
-   "channel": "Ligue 1+",
-   "start": "2026-12-24T11:00:00.000Z",
-   "competition": null,
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "beIN SPORTS 2|2026-12-24T11:00:00.000Z|Bundesliga | Leipzig|Borussia Dortmund",
-   "home": "Bundesliga | Leipzig",
-   "away": "Borussia Dortmund",
-   "channel": "beIN SPORTS 2",
-   "start": "2026-12-24T11:00:00.000Z",
-   "competition": "Bundesliga",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "Canal+ Sport 3|2026-12-24T11:05:00.000Z|Histoires de Premier League 2026|2027",
-   "home": "Histoires de Premier League 2026",
-   "away": "2027",
-   "channel": "Canal+ Sport 3",
-   "start": "2026-12-24T11:05:00.000Z",
-   "competition": "Premier League",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "Evenements Sports 4K UHD|2026-12-24T11:07:00.000Z|Histoires de Premier League 2026|2027",
-   "home": "Histoires de Premier League 2026",
-   "away": "2027",
-   "channel": "Evenements Sports 4K UHD",
-   "start": "2026-12-24T11:07:00.000Z",
-   "competition": "Premier League",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "NickJr|2026-12-24T11:07:00.000Z|Ruben & Cie (La cabane dans l'arbre|La mangeoire à poulets) S1",
-   "home": "Ruben & Cie (La cabane dans l'arbre",
-   "away": "La mangeoire à poulets) S1",
-   "channel": "NickJr",
-   "start": "2026-12-24T11:07:00.000Z",
-   "competition": "CAN",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "Canal+ Sport 3|2026-12-24T11:33:00.000Z|Histoires de Premier League 2026|2027",
-   "home": "Histoires de Premier League 2026",
-   "away": "2027",
-   "channel": "Canal+ Sport 3",
-   "start": "2026-12-24T11:33:00.000Z",
-   "competition": "Premier League",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "Canal+ Sport 2|2026-12-24T11:45:00.000Z|Lorient|Lille",
-   "home": "Lorient",
-   "away": "Lille",
-   "channel": "Canal+ Sport 2",
-   "start": "2026-12-24T11:45:00.000Z",
-   "competition": "Ligue 1",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "DAZN 1|2026-12-24T11:45:00.000Z|Celta Vigo|Atlético Madrid",
-   "home": "Celta Vigo",
-   "away": "Atlético Madrid",
-   "channel": "DAZN 1",
-   "start": "2026-12-24T11:45:00.000Z",
-   "competition": "Liga",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "Canal+ Sport 3|2026-12-24T12:00:00.000Z|Nottingham Forest|Everton",
-   "home": "Nottingham Forest",
-   "away": "Everton",
-   "channel": "Canal+ Sport 3",
-   "start": "2026-12-24T12:00:00.000Z",
-   "competition": "Premier League",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "OLPLAY|2026-12-24T12:00:00.000Z|Ligue 1 McDonald's | Lyon|Auxerre",
-   "home": "Ligue 1 McDonald's | Lyon",
-   "away": "Auxerre",
-   "channel": "OLPLAY",
-   "start": "2026-12-24T12:00:00.000Z",
-   "competition": "Ligue 1",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "beIN SPORTS 1|2026-12-24T12:30:00.000Z|Coupe de France | Lens|Reipertswiller",
-   "home": "Coupe de France | Lens",
-   "away": "Reipertswiller",
-   "channel": "beIN SPORTS 1",
-   "start": "2026-12-24T12:30:00.000Z",
-   "competition": null,
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "DAZN 2|2026-12-24T12:40:00.000Z|Inter Milan|Lazio Rome",
-   "home": "Inter Milan",
-   "away": "Lazio Rome",
-   "channel": "DAZN 2",
-   "start": "2026-12-24T12:40:00.000Z",
-   "competition": null,
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "ElevenSports2FR|2026-12-24T12:40:00.000Z|Inter Milan|Lazio Rome",
-   "home": "Inter Milan",
-   "away": "Lazio Rome",
-   "channel": "ElevenSports2FR",
-   "start": "2026-12-24T12:40:00.000Z",
-   "competition": null,
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "Ligue 1+|2026-12-24T13:00:00.000Z|Ligue 1 McDonald's | Paris FC|Angers",
-   "home": "Ligue 1 McDonald's | Paris FC",
-   "away": "Angers",
-   "channel": "Ligue 1+",
-   "start": "2026-12-24T13:00:00.000Z",
-   "competition": "Ligue 1",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "beIN SPORTS 2|2026-12-24T13:00:00.000Z|Bundesliga | Bayern Munich|Werder Brême",
-   "home": "Bundesliga | Bayern Munich",
-   "away": "Werder Brême",
-   "channel": "beIN SPORTS 2",
-   "start": "2026-12-24T13:00:00.000Z",
-   "competition": "Bundesliga",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "ElevenSports1FR|2026-12-24T13:10:00.000Z|Atalanta|Napoli",
-   "home": "Atalanta",
-   "away": "Napoli",
-   "channel": "ElevenSports1FR",
-   "start": "2026-12-24T13:10:00.000Z",
-   "competition": "Serie A",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "Canal+ Sport 2|2026-12-24T13:28:00.000Z|Fribourg|Stuttgart",
-   "home": "Fribourg",
-   "away": "Stuttgart",
-   "channel": "Canal+ Sport 2",
-   "start": "2026-12-24T13:28:00.000Z",
-   "competition": "Bundesliga",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "Canal+ Sport 1|2026-12-24T13:44:00.000Z|Histoires de Premier League 2026|2027",
-   "home": "Histoires de Premier League 2026",
-   "away": "2027",
-   "channel": "Canal+ Sport 1",
-   "start": "2026-12-24T13:44:00.000Z",
-   "competition": "Premier League",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "DAZN 1|2026-12-24T13:45:00.000Z|Atalanta Bergame|Naples",
-   "home": "Atalanta Bergame",
-   "away": "Naples",
-   "channel": "DAZN 1",
-   "start": "2026-12-24T13:45:00.000Z",
-   "competition": "Serie A",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "OLPLAY|2026-12-24T14:45:00.000Z|Ligue Europa | Lyon|Crystal Palace",
-   "home": "Ligue Europa | Lyon",
-   "away": "Crystal Palace",
-   "channel": "OLPLAY",
-   "start": "2026-12-24T14:45:00.000Z",
-   "competition": "Europa League",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "Canal+ Foot|2026-12-24T14:59:00.000Z|Premier League | Arsenal|Manchester United",
-   "home": "Premier League | Arsenal",
-   "away": "Manchester United",
-   "channel": "Canal+ Foot",
-   "start": "2026-12-24T14:59:00.000Z",
-   "competition": "Premier League",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "beIN SPORTS 2|2026-12-24T15:00:00.000Z|Süper Lig | Kasimpasa|Fenerbahçe",
-   "home": "Süper Lig | Kasimpasa",
-   "away": "Fenerbahçe",
-   "channel": "beIN SPORTS 2",
-   "start": "2026-12-24T15:00:00.000Z",
-   "competition": null,
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "Ligue 1+|2026-12-24T15:02:00.000Z|Ligue 1 McDonald's | Le Havre|Strasbourg",
-   "home": "Ligue 1 McDonald's | Le Havre",
-   "away": "Strasbourg",
-   "channel": "Ligue 1+",
-   "start": "2026-12-24T15:02:00.000Z",
-   "competition": "Ligue 1",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "Canal+ Sport 1|2026-12-24T15:06:00.000Z|Leipzig|Borussia Dortmund",
-   "home": "Leipzig",
-   "away": "Borussia Dortmund",
-   "channel": "Canal+ Sport 1",
-   "start": "2026-12-24T15:06:00.000Z",
-   "competition": "Bundesliga",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "ElevenSports1FR|2026-12-24T15:10:00.000Z|AS Roma|Juventus",
-   "home": "AS Roma",
-   "away": "Juventus",
-   "channel": "ElevenSports1FR",
-   "start": "2026-12-24T15:10:00.000Z",
-   "competition": null,
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "beIN SPORTS 1|2026-12-24T15:30:00.000Z|Coupe de France | St-Pierre de Milizac|Paris-SG",
-   "home": "Coupe de France | St-Pierre de Milizac",
-   "away": "Paris-SG",
-   "channel": "beIN SPORTS 1",
-   "start": "2026-12-24T15:30:00.000Z",
-   "competition": null,
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "Canal+ Sport 4|2026-12-24T15:45:00.000Z|Castellon|Grenade",
-   "home": "Castellon",
-   "away": "Grenade",
-   "channel": "Canal+ Sport 4",
-   "start": "2026-12-24T15:45:00.000Z",
-   "competition": "Liga",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "DAZN 1|2026-12-24T15:50:00.000Z|AS Roma|Juventus Turin",
-   "home": "AS Roma",
-   "away": "Juventus Turin",
-   "channel": "DAZN 1",
-   "start": "2026-12-24T15:50:00.000Z",
-   "competition": "Serie A",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "CANAL+ PREMIERE CENTRE|2026-12-24T16:00:00.000Z|Platini|Saison 1",
-   "home": "Platini",
-   "away": "Saison 1",
-   "channel": "CANAL+ PREMIERE CENTRE",
-   "start": "2026-12-24T16:00:00.000Z",
-   "competition": null,
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "CANAL+ PREMIERE CENTRE|2026-12-24T16:30:00.000Z|Platini|Saison 1",
-   "home": "Platini",
-   "away": "Saison 1",
-   "channel": "CANAL+ PREMIERE CENTRE",
-   "start": "2026-12-24T16:30:00.000Z",
-   "competition": "Coupe du monde",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "ElevenProL1|2026-12-24T16:35:00.000Z|Anvers|OH Louvain",
-   "home": "Anvers",
-   "away": "OH Louvain",
-   "channel": "ElevenProL1",
-   "start": "2026-12-24T16:35:00.000Z",
-   "competition": null,
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "Evenements Sports 4K UHD|2026-12-24T16:43:00.000Z|Histoires de Premier League 2026|2027",
-   "home": "Histoires de Premier League 2026",
-   "away": "2027",
-   "channel": "Evenements Sports 4K UHD",
-   "start": "2026-12-24T16:43:00.000Z",
-   "competition": "Premier League",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
   {
    "id": "Télésud|2026-12-24T16:54:00.000Z|Jenny sans frein|S01E02",
    "home": "Jenny sans frein",
@@ -493,6 +63,26 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "DAZN 1|2026-12-24T17:10:00.000Z|FC Barcelone|Real Sociedad",
+   "home": "FC Barcelone",
+   "away": "Real Sociedad",
+   "channel": "DAZN 1",
+   "start": "2026-12-24T17:10:00.000Z",
+   "competition": "Liga",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports1FR|2026-12-24T17:10:00.000Z|FC Barcelone|Real Sociedad",
+   "home": "FC Barcelone",
+   "away": "Real Sociedad",
+   "channel": "ElevenSports1FR",
+   "start": "2026-12-24T17:10:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "Canal+ Foot|2026-12-24T17:11:00.000Z|Premier League | Brighton & Hove Albion|Ipswich Town",
    "home": "Premier League | Brighton & Hove Albion",
    "away": "Ipswich Town",
@@ -513,16 +103,6 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Canal+ Sport 1|2026-12-24T17:41:00.000Z|AS Real Bamako|Associação Black Bulls Maputo",
-   "home": "AS Real Bamako",
-   "away": "Associação Black Bulls Maputo",
-   "channel": "Canal+ Sport 1",
-   "start": "2026-12-24T17:41:00.000Z",
-   "competition": "CAN",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
    "id": "Canal+ Sport 2|2026-12-24T17:42:00.000Z|Maghreb de Fès|Horoya",
    "home": "Maghreb de Fès",
    "away": "Horoya",
@@ -533,12 +113,12 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "DAZN 1|2026-12-24T17:50:00.000Z|FC Barcelone|Real Sociedad",
-   "home": "FC Barcelone",
-   "away": "Real Sociedad",
-   "channel": "DAZN 1",
-   "start": "2026-12-24T17:50:00.000Z",
-   "competition": "Liga",
+   "id": "Canal+ Sport 1|2026-12-24T17:48:00.000Z|AS Real Bamako|Associação Black Bulls Maputo",
+   "home": "AS Real Bamako",
+   "away": "Associação Black Bulls Maputo",
+   "channel": "Canal+ Sport 1",
+   "start": "2026-12-24T17:48:00.000Z",
+   "competition": "CAN",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -623,16 +203,6 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Canal+ Sport 1|2026-12-24T19:53:00.000Z|Histoires de Premier League 2026|2027",
-   "home": "Histoires de Premier League 2026",
-   "away": "2027",
-   "channel": "Canal+ Sport 1",
-   "start": "2026-12-24T19:53:00.000Z",
-   "competition": "Premier League",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
    "id": "ElevenProL1|2026-12-24T20:00:00.000Z|Westerlo|La Gantoise",
    "home": "Westerlo",
    "away": "La Gantoise",
@@ -643,12 +213,62 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Canal+ Sport 4|2026-12-24T20:30:00.000Z|Colombe|Orlando Pirates",
+   "id": "Canal+ Sport 1|2026-12-24T20:03:00.000Z|Histoires de Premier League 2026|2027",
+   "home": "Histoires de Premier League 2026",
+   "away": "2027",
+   "channel": "Canal+ Sport 1",
+   "start": "2026-12-24T20:03:00.000Z",
+   "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Sport 4|2026-12-24T20:32:00.000Z|Colombe|Orlando Pirates",
    "home": "Colombe",
    "away": "Orlando Pirates",
    "channel": "Canal+ Sport 4",
-   "start": "2026-12-24T20:30:00.000Z",
+   "start": "2026-12-24T20:32:00.000Z",
    "competition": "Ligue des champions",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 1|2026-12-24T20:35:00.000Z|Celta Vigo|Atlético Madrid",
+   "home": "Celta Vigo",
+   "away": "Atlético Madrid",
+   "channel": "DAZN 1",
+   "start": "2026-12-24T20:35:00.000Z",
+   "competition": "Liga",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports1FR|2026-12-24T20:35:00.000Z|Celta de Vigo|Atlético de Madrid",
+   "home": "Celta de Vigo",
+   "away": "Atlético de Madrid",
+   "channel": "ElevenSports1FR",
+   "start": "2026-12-24T20:35:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 2|2026-12-24T20:55:00.000Z|Minnesota Vikings|Detroit Lions",
+   "home": "Minnesota Vikings",
+   "away": "Detroit Lions",
+   "channel": "DAZN 2",
+   "start": "2026-12-24T20:55:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports2FR|2026-12-24T20:55:00.000Z|Minnesota Vikings|Detroit Lions",
+   "home": "Minnesota Vikings",
+   "away": "Detroit Lions",
+   "channel": "ElevenSports2FR",
+   "start": "2026-12-24T20:55:00.000Z",
+   "competition": null,
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -679,16 +299,6 @@
    "channel": "ElevenSports2FR",
    "start": "2026-12-24T21:20:00.000Z",
    "competition": null,
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "DAZN 1|2026-12-24T21:35:00.000Z|Celta Vigo|Atlético Madrid",
-   "home": "Celta Vigo",
-   "away": "Atlético Madrid",
-   "channel": "DAZN 1",
-   "start": "2026-12-24T21:35:00.000Z",
-   "competition": "Liga",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -743,9 +353,19 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "ElevenSports1FR|2026-12-24T22:25:00.000Z|Atalanta|Napoli",
-   "home": "Atalanta",
-   "away": "Napoli",
+   "id": "DAZN 1|2026-12-24T22:25:00.000Z|Atalanta Bergame|Naples",
+   "home": "Atalanta Bergame",
+   "away": "Naples",
+   "channel": "DAZN 1",
+   "start": "2026-12-24T22:25:00.000Z",
+   "competition": "Serie A",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports1FR|2026-12-24T22:25:00.000Z|Atalanta Bergame|Naples",
+   "home": "Atalanta Bergame",
+   "away": "Naples",
    "channel": "ElevenSports1FR",
    "start": "2026-12-24T22:25:00.000Z",
    "competition": "Serie A",
@@ -1833,16 +1453,6 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Ligue 1+|2026-12-25T23:00:00.000Z|Ligue 1 McDonald's | Nice|Lens",
-   "home": "Ligue 1 McDonald's | Nice",
-   "away": "Lens",
-   "channel": "Ligue 1+",
-   "start": "2026-12-25T23:00:00.000Z",
-   "competition": "Ligue 1",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
    "id": "beIN SPORTS 2|2026-12-25T23:00:00.000Z|Coupe de France | Nice|Toulouse",
    "home": "Coupe de France | Nice",
    "away": "Toulouse",
@@ -1859,6 +1469,16 @@
    "channel": "GULLI AFRICA",
    "start": "2026-12-25T23:05:00.000Z",
    "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Ligue 1+|2026-12-25T23:08:00.000Z|Ligue 1 McDonald's | Nice|Lens",
+   "home": "Ligue 1 McDonald's | Nice",
+   "away": "Lens",
+   "channel": "Ligue 1+",
+   "start": "2026-12-25T23:08:00.000Z",
+   "competition": "Ligue 1",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -1913,11 +1533,11 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Ligue 1+|2026-12-26T01:01:00.000Z|Ligue 1 McDonald's | Le Havre|Le Mans",
+   "id": "Ligue 1+|2026-12-26T01:13:00.000Z|Ligue 1 McDonald's | Le Havre|Le Mans",
    "home": "Ligue 1 McDonald's | Le Havre",
    "away": "Le Mans",
    "channel": "Ligue 1+",
-   "start": "2026-12-26T01:01:00.000Z",
+   "start": "2026-12-26T01:13:00.000Z",
    "competition": "Ligue 1",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -2043,11 +1663,11 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Ligue 1+|2026-12-26T04:00:00.000Z|Ligue 1 McDonald's | Marseille|Nice",
+   "id": "Ligue 1+|2026-12-26T03:53:00.000Z|Ligue 1 McDonald's | Marseille|Nice",
    "home": "Ligue 1 McDonald's | Marseille",
    "away": "Nice",
    "channel": "Ligue 1+",
-   "start": "2026-12-26T04:00:00.000Z",
+   "start": "2026-12-26T03:53:00.000Z",
    "competition": "Ligue 1",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -2353,11 +1973,21 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Ligue 1+|2026-12-26T11:05:00.000Z|Ligue 1 McDonald's | Monaco|Angers",
+   "id": "DAZN 1|2026-12-26T11:05:00.000Z|FC Barcelone|Real Sociedad",
+   "home": "FC Barcelone",
+   "away": "Real Sociedad",
+   "channel": "DAZN 1",
+   "start": "2026-12-26T11:05:00.000Z",
+   "competition": "Liga",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Ligue 1+|2026-12-26T11:08:00.000Z|Ligue 1 McDonald's | Monaco|Angers",
    "home": "Ligue 1 McDonald's | Monaco",
    "away": "Angers",
    "channel": "Ligue 1+",
-   "start": "2026-12-26T11:05:00.000Z",
+   "start": "2026-12-26T11:08:00.000Z",
    "competition": "Ligue 1",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -2463,11 +2093,11 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Ligue 1+|2026-12-26T13:00:00.000Z|Ligue 1 McDonald's | Lorient|Lille",
+   "id": "Ligue 1+|2026-12-26T13:07:00.000Z|Ligue 1 McDonald's | Lorient|Lille",
    "home": "Ligue 1 McDonald's | Lorient",
    "away": "Lille",
    "channel": "Ligue 1+",
-   "start": "2026-12-26T13:00:00.000Z",
+   "start": "2026-12-26T13:07:00.000Z",
    "competition": "Ligue 1",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -2498,6 +2128,16 @@
    "away": "Saison 1",
    "channel": "CANAL+ PREMIERE OUEST",
    "start": "2026-12-26T13:26:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 1|2026-12-26T13:35:00.000Z|Philadelphia Eagles|Houston Texans",
+   "home": "Philadelphia Eagles",
+   "away": "Houston Texans",
+   "channel": "DAZN 1",
+   "start": "2026-12-26T13:35:00.000Z",
    "competition": null,
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -2733,16 +2373,6 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Ligue 1+|2026-12-26T17:00:00.000Z|Ligue 1 McDonald's | Lyon|Monaco",
-   "home": "Ligue 1 McDonald's | Lyon",
-   "away": "Monaco",
-   "channel": "Ligue 1+",
-   "start": "2026-12-26T17:00:00.000Z",
-   "competition": "Ligue 1",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
    "id": "OLPLAY|2026-12-26T17:00:00.000Z|Ligue Europa | Lyon|Crystal Palace",
    "home": "Ligue Europa | Lyon",
    "away": "Crystal Palace",
@@ -2759,6 +2389,16 @@
    "channel": "beIN SPORTS 2",
    "start": "2026-12-26T17:00:00.000Z",
    "competition": "Ligue 2",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Ligue 1+|2026-12-26T17:03:00.000Z|Ligue 1 McDonald's | Lyon|Monaco",
+   "home": "Ligue 1 McDonald's | Lyon",
+   "away": "Monaco",
+   "channel": "Ligue 1+",
+   "start": "2026-12-26T17:03:00.000Z",
+   "competition": "Ligue 1",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -2843,12 +2483,12 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Ligue 1+|2026-12-26T19:00:00.000Z|Ligue 1 McDonald's | Nice|Paris-SG",
-   "home": "Ligue 1 McDonald's | Nice",
-   "away": "Paris-SG",
-   "channel": "Ligue 1+",
-   "start": "2026-12-26T19:00:00.000Z",
-   "competition": "Ligue 1",
+   "id": "DAZN 1|2026-12-26T18:55:00.000Z|FC Barcelone|Real Sociedad",
+   "home": "FC Barcelone",
+   "away": "Real Sociedad",
+   "channel": "DAZN 1",
+   "start": "2026-12-26T18:55:00.000Z",
+   "competition": "Liga",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -2869,6 +2509,16 @@
    "channel": "beIN SPORTS 3",
    "start": "2026-12-26T19:00:00.000Z",
    "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Ligue 1+|2026-12-26T19:01:00.000Z|Ligue 1 McDonald's | Nice|Paris-SG",
+   "home": "Ligue 1 McDonald's | Nice",
+   "away": "Paris-SG",
+   "channel": "Ligue 1+",
+   "start": "2026-12-26T19:01:00.000Z",
+   "competition": "Ligue 1",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -2953,22 +2603,22 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Ligue 1+|2026-12-26T21:00:00.000Z|Ligue 1 McDonald's | Auxerre|Marseille",
-   "home": "Ligue 1 McDonald's | Auxerre",
-   "away": "Marseille",
-   "channel": "Ligue 1+",
-   "start": "2026-12-26T21:00:00.000Z",
-   "competition": "Ligue 1",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
    "id": "beIN SPORTS 2|2026-12-26T21:00:00.000Z|Coupe de France | Nice|Toulouse",
    "home": "Coupe de France | Nice",
    "away": "Toulouse",
    "channel": "beIN SPORTS 2",
    "start": "2026-12-26T21:00:00.000Z",
    "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Ligue 1+|2026-12-26T21:04:00.000Z|Ligue 1 McDonald's | Auxerre|Marseille",
+   "home": "Ligue 1 McDonald's | Auxerre",
+   "away": "Marseille",
+   "channel": "Ligue 1+",
+   "start": "2026-12-26T21:04:00.000Z",
+   "competition": "Ligue 1",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -3083,11 +2733,11 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Canal+ Sport 2|2026-12-26T23:09:00.000Z|Maghreb de Fès|Horoya",
+   "id": "Canal+ Sport 2|2026-12-26T23:15:00.000Z|Maghreb de Fès|Horoya",
    "home": "Maghreb de Fès",
    "away": "Horoya",
    "channel": "Canal+ Sport 2",
-   "start": "2026-12-26T23:09:00.000Z",
+   "start": "2026-12-26T23:15:00.000Z",
    "competition": "Ligue des champions",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -3103,22 +2753,32 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Canal+ Sport 1|2026-12-26T23:58:00.000Z|Histoires de Premier League 2026|2027",
+   "id": "Canal+ Sport 3|2026-12-26T23:51:00.000Z|Histoires de Premier League 2026|2027",
    "home": "Histoires de Premier League 2026",
    "away": "2027",
-   "channel": "Canal+ Sport 1",
-   "start": "2026-12-26T23:58:00.000Z",
+   "channel": "Canal+ Sport 3",
+   "start": "2026-12-26T23:51:00.000Z",
    "competition": "Premier League",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Canal+ Sport 2|2026-12-27T00:50:00.000Z|Colombe|Orlando Pirates",
-   "home": "Colombe",
-   "away": "Orlando Pirates",
-   "channel": "Canal+ Sport 2",
-   "start": "2026-12-27T00:50:00.000Z",
-   "competition": "Ligue des champions",
+   "id": "Canal+ Sport 1|2026-12-27T00:01:00.000Z|Histoires de Premier League 2026|2027",
+   "home": "Histoires de Premier League 2026",
+   "away": "2027",
+   "channel": "Canal+ Sport 1",
+   "start": "2026-12-27T00:01:00.000Z",
+   "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 2|2026-12-27T00:45:00.000Z|Atlético Madrid|FC Barcelone",
+   "home": "Atlético Madrid",
+   "away": "FC Barcelone",
+   "channel": "DAZN 2",
+   "start": "2026-12-27T00:45:00.000Z",
+   "competition": "Liga",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -3129,6 +2789,16 @@
    "channel": "ElevenSports2FR",
    "start": "2026-12-27T00:50:00.000Z",
    "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Sport 2|2026-12-27T01:00:00.000Z|Colombe|Orlando Pirates",
+   "home": "Colombe",
+   "away": "Orlando Pirates",
+   "channel": "Canal+ Sport 2",
+   "start": "2026-12-27T01:00:00.000Z",
+   "competition": "Ligue des champions",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -3183,6 +2853,16 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "Canal+ Sport 1|2026-12-27T02:00:00.000Z|Histoires de Premier League 2026|2027",
+   "home": "Histoires de Premier League 2026",
+   "away": "2027",
+   "channel": "Canal+ Sport 1",
+   "start": "2026-12-27T02:00:00.000Z",
+   "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "ElevenProL1|2026-12-27T02:00:00.000Z|La Louvière|Waasland-Beveren",
    "home": "La Louvière",
    "away": "Waasland-Beveren",
@@ -3203,12 +2883,22 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Canal+ Sport 1|2026-12-27T02:23:00.000Z|Maghreb de Fès|Horoya",
+   "id": "Canal+ Sport 1|2026-12-27T02:28:00.000Z|Maghreb de Fès|Horoya",
    "home": "Maghreb de Fès",
    "away": "Horoya",
    "channel": "Canal+ Sport 1",
-   "start": "2026-12-27T02:23:00.000Z",
+   "start": "2026-12-27T02:28:00.000Z",
    "competition": "Ligue des champions",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 1|2026-12-27T02:30:00.000Z|FC Barcelone|Real Sociedad",
+   "home": "FC Barcelone",
+   "away": "Real Sociedad",
+   "channel": "DAZN 1",
+   "start": "2026-12-27T02:30:00.000Z",
+   "competition": "Liga",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -3253,6 +2943,16 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "DAZN 2|2026-12-27T03:55:00.000Z|Atlético Madrid|Betis Séville",
+   "home": "Atlético Madrid",
+   "away": "Betis Séville",
+   "channel": "DAZN 2",
+   "start": "2026-12-27T03:55:00.000Z",
+   "competition": "Liga",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "ElevenSports2FR|2026-12-27T04:00:00.000Z|Atlético Madrid|Betis Séville",
    "home": "Atlético Madrid",
    "away": "Betis Séville",
@@ -3269,6 +2969,16 @@
    "channel": "Ligue 1+",
    "start": "2026-12-27T04:00:00.000Z",
    "competition": "Ligue 1",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Sport 3|2026-12-27T04:27:00.000Z|Histoires de Premier League 2026|2027",
+   "home": "Histoires de Premier League 2026",
+   "away": "2027",
+   "channel": "Canal+ Sport 3",
+   "start": "2026-12-27T04:27:00.000Z",
+   "competition": "Premier League",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -3323,11 +3033,11 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Canal+ Sport 2|2026-12-27T05:24:00.000Z|Histoires de Premier League 2026|2027",
+   "id": "Canal+ Sport 2|2026-12-27T05:19:00.000Z|Histoires de Premier League 2026|2027",
    "home": "Histoires de Premier League 2026",
    "away": "2027",
    "channel": "Canal+ Sport 2",
-   "start": "2026-12-27T05:24:00.000Z",
+   "start": "2026-12-27T05:19:00.000Z",
    "competition": "Premier League",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -3343,12 +3053,22 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Canal+ Sport 2|2026-12-27T05:51:00.000Z|Bayern Munich|Werder Brême",
+   "id": "Canal+ Sport 2|2026-12-27T05:48:00.000Z|Bayern Munich|Werder Brême",
    "home": "Bayern Munich",
    "away": "Werder Brême",
    "channel": "Canal+ Sport 2",
-   "start": "2026-12-27T05:51:00.000Z",
+   "start": "2026-12-27T05:48:00.000Z",
    "competition": "Bundesliga",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 1|2026-12-27T06:00:00.000Z|Atalanta Bergame|Inter Milan",
+   "home": "Atalanta Bergame",
+   "away": "Inter Milan",
+   "channel": "DAZN 1",
+   "start": "2026-12-27T06:00:00.000Z",
+   "competition": "Serie A",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -3383,11 +3103,11 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Canal+ Sport 3|2026-12-27T06:15:00.000Z|Histoires de Premier League 2026|2027",
+   "id": "Canal+ Sport 3|2026-12-27T06:42:00.000Z|Histoires de Premier League 2026|2027",
    "home": "Histoires de Premier League 2026",
    "away": "2027",
    "channel": "Canal+ Sport 3",
-   "start": "2026-12-27T06:15:00.000Z",
+   "start": "2026-12-27T06:42:00.000Z",
    "competition": "Premier League",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -3433,12 +3153,22 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Canal+ Sport 2|2026-12-27T07:32:00.000Z|Deportivo La Corogne|Real Madrid",
+   "id": "Canal+ Sport 2|2026-12-27T07:31:00.000Z|Deportivo La Corogne|Real Madrid",
    "home": "Deportivo La Corogne",
    "away": "Real Madrid",
    "channel": "Canal+ Sport 2",
-   "start": "2026-12-27T07:32:00.000Z",
+   "start": "2026-12-27T07:31:00.000Z",
    "competition": "Liga",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 1|2026-12-27T07:50:00.000Z|Inter Milan|Naples",
+   "home": "Inter Milan",
+   "away": "Naples",
+   "channel": "DAZN 1",
+   "start": "2026-12-27T07:50:00.000Z",
+   "competition": "Serie A",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -3483,16 +3213,6 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Canal+ Sport 3|2026-12-27T08:33:00.000Z|Histoires de Premier League 2026|2027",
-   "home": "Histoires de Premier League 2026",
-   "away": "2027",
-   "channel": "Canal+ Sport 3",
-   "start": "2026-12-27T08:33:00.000Z",
-   "competition": "Premier League",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
    "id": "beIN SPORTS 2|2026-12-27T09:00:00.000Z|Süper Lig | Galatasaray|Alanyaspor",
    "home": "Süper Lig | Galatasaray",
    "away": "Alanyaspor",
@@ -3503,11 +3223,11 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Canal+ Sport 1|2026-12-27T09:51:00.000Z|Maghreb de Fès|Horoya",
+   "id": "Canal+ Sport 1|2026-12-27T09:56:00.000Z|Maghreb de Fès|Horoya",
    "home": "Maghreb de Fès",
    "away": "Horoya",
    "channel": "Canal+ Sport 1",
-   "start": "2026-12-27T09:51:00.000Z",
+   "start": "2026-12-27T09:56:00.000Z",
    "competition": "Ligue des champions",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -3543,6 +3263,16 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "Canal+ Sport 3|2026-12-27T10:45:00.000Z|Histoires de Premier League 2026|2027",
+   "home": "Histoires de Premier League 2026",
+   "away": "2027",
+   "channel": "Canal+ Sport 3",
+   "start": "2026-12-27T10:45:00.000Z",
+   "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "beIN SPORTS 2|2026-12-27T11:00:00.000Z|Coupe de France | St-Pierre de Milizac|Paris-SG",
    "home": "Coupe de France | St-Pierre de Milizac",
    "away": "Paris-SG",
@@ -3569,6 +3299,16 @@
    "channel": "NickJr",
    "start": "2026-12-27T11:06:00.000Z",
    "competition": "CAN",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 1|2026-12-27T11:25:00.000Z|Lille|Paris-SG",
+   "home": "Lille",
+   "away": "Paris-SG",
+   "channel": "DAZN 1",
+   "start": "2026-12-27T11:25:00.000Z",
+   "competition": "Ligue 1",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -3613,16 +3353,6 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Canal+ Sport 3|2026-12-27T12:36:00.000Z|Histoires de Premier League 2026|2027",
-   "home": "Histoires de Premier League 2026",
-   "away": "2027",
-   "channel": "Canal+ Sport 3",
-   "start": "2026-12-27T12:36:00.000Z",
-   "competition": "Premier League",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
    "id": "Ligue 1+|2026-12-27T13:00:00.000Z|Ligue 1 McDonald's | Brest|Paris FC",
    "home": "Ligue 1 McDonald's | Brest",
    "away": "Paris FC",
@@ -3643,6 +3373,16 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "DAZN 1|2026-12-27T13:15:00.000Z|Atalanta Bergame|Inter Milan",
+   "home": "Atalanta Bergame",
+   "away": "Inter Milan",
+   "channel": "DAZN 1",
+   "start": "2026-12-27T13:15:00.000Z",
+   "competition": "Serie A",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "ElevenSports1FR|2026-12-27T13:20:00.000Z|Atalanta Bergame|Inter Milan",
    "home": "Atalanta Bergame",
    "away": "Inter Milan",
@@ -3653,11 +3393,11 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Canal+ Sport 1|2026-12-27T13:41:00.000Z|Histoires de Premier League 2026|2027",
+   "id": "Canal+ Sport 1|2026-12-27T13:43:00.000Z|Histoires de Premier League 2026|2027",
    "home": "Histoires de Premier League 2026",
    "away": "2027",
    "channel": "Canal+ Sport 1",
-   "start": "2026-12-27T13:41:00.000Z",
+   "start": "2026-12-27T13:43:00.000Z",
    "competition": "Premier League",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -3733,16 +3473,6 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Canal+ Sport 1|2026-12-27T15:00:00.000Z|AS Real Bamako|Associação Black Bulls Maputo",
-   "home": "AS Real Bamako",
-   "away": "Associação Black Bulls Maputo",
-   "channel": "Canal+ Sport 1",
-   "start": "2026-12-27T15:00:00.000Z",
-   "competition": "CAN",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
    "id": "Ligue 1+|2026-12-27T15:00:00.000Z|Ligue 1 McDonald's | Toulouse|Paris-SG",
    "home": "Ligue 1 McDonald's | Toulouse",
    "away": "Paris-SG",
@@ -3769,6 +3499,26 @@
    "channel": "beIN SPORTS 2",
    "start": "2026-12-27T15:00:00.000Z",
    "competition": "Bundesliga",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Sport 1|2026-12-27T15:04:00.000Z|AS Real Bamako|Associação Black Bulls Maputo",
+   "home": "AS Real Bamako",
+   "away": "Associação Black Bulls Maputo",
+   "channel": "Canal+ Sport 1",
+   "start": "2026-12-27T15:04:00.000Z",
+   "competition": "CAN",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 1|2026-12-27T15:05:00.000Z|Inter Milan|Naples",
+   "home": "Inter Milan",
+   "away": "Naples",
+   "channel": "DAZN 1",
+   "start": "2026-12-27T15:05:00.000Z",
+   "competition": "Serie A",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -3883,6 +3633,16 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "DAZN 1|2026-12-27T17:10:00.000Z|Philadelphia Eagles|Houston Texans",
+   "home": "Philadelphia Eagles",
+   "away": "Houston Texans",
+   "channel": "DAZN 1",
+   "start": "2026-12-27T17:10:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "ElevenSports1FR|2026-12-27T17:30:00.000Z|Philadelphia Eagles|Houston Texans",
    "home": "Philadelphia Eagles",
    "away": "Houston Texans",
@@ -3893,11 +3653,11 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Canal+ Sport 1|2026-12-27T17:34:00.000Z|Bayern Munich|Werder Brême",
+   "id": "Canal+ Sport 1|2026-12-27T17:40:00.000Z|Bayern Munich|Werder Brême",
    "home": "Bayern Munich",
    "away": "Werder Brême",
    "channel": "Canal+ Sport 1",
-   "start": "2026-12-27T17:34:00.000Z",
+   "start": "2026-12-27T17:40:00.000Z",
    "competition": "Bundesliga",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -3953,6 +3713,16 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "Canal+ Sport 3|2026-12-27T18:55:00.000Z|Crystal Palace|Arsenal",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "channel": "Canal+ Sport 3",
+   "start": "2026-12-27T18:55:00.000Z",
+   "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "Evenements Sports 4K UHD|2026-12-27T18:55:00.000Z|Crystal Palace|Arsenal",
    "home": "Crystal Palace",
    "away": "Arsenal",
@@ -3983,11 +3753,11 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Canal+ Sport 1|2026-12-27T19:14:00.000Z|Histoires de Premier League 2026|2027",
+   "id": "Canal+ Sport 1|2026-12-27T19:23:00.000Z|Histoires de Premier League 2026|2027",
    "home": "Histoires de Premier League 2026",
    "away": "2027",
    "channel": "Canal+ Sport 1",
-   "start": "2026-12-27T19:14:00.000Z",
+   "start": "2026-12-27T19:23:00.000Z",
    "competition": "Premier League",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -4073,11 +3843,21 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "DAZN 1|2026-12-27T21:15:00.000Z|TBC|TBC",
-   "home": "TBC",
-   "away": "TBC",
+   "id": "Canal+ Sport 3|2026-12-27T21:10:00.000Z|Histoires de Premier League 2026|2027",
+   "home": "Histoires de Premier League 2026",
+   "away": "2027",
+   "channel": "Canal+ Sport 3",
+   "start": "2026-12-27T21:10:00.000Z",
+   "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 1|2026-12-27T21:20:00.000Z|Kansas City Chiefs|San Francisco 49ers",
+   "home": "Kansas City Chiefs",
+   "away": "San Francisco 49ers",
    "channel": "DAZN 1",
-   "start": "2026-12-27T21:15:00.000Z",
+   "start": "2026-12-27T21:20:00.000Z",
    "competition": null,
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -4123,11 +3903,21 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Canal+ Sport 1|2026-12-27T22:10:00.000Z|AS Real Bamako|Associação Black Bulls Maputo",
+   "id": "Canal+ Sport 3|2026-12-27T22:04:00.000Z|Coventry City|Chelsea",
+   "home": "Coventry City",
+   "away": "Chelsea",
+   "channel": "Canal+ Sport 3",
+   "start": "2026-12-27T22:04:00.000Z",
+   "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Sport 1|2026-12-27T22:15:00.000Z|AS Real Bamako|Associação Black Bulls Maputo",
    "home": "AS Real Bamako",
    "away": "Associação Black Bulls Maputo",
    "channel": "Canal+ Sport 1",
-   "start": "2026-12-27T22:10:00.000Z",
+   "start": "2026-12-27T22:15:00.000Z",
    "competition": "CAN",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -4193,11 +3983,11 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "TV Lux|2026-12-27T23:01:00.000Z|TV Lux Sport|Le Direct",
-   "home": "TV Lux Sport",
-   "away": "Le Direct",
-   "channel": "TV Lux",
-   "start": "2026-12-27T23:01:00.000Z",
+   "id": "OLPLAY|2026-12-27T23:00:00.000Z|Coupe de France | Lyon|Nancy",
+   "home": "Coupe de France | Lyon",
+   "away": "Nancy",
+   "channel": "OLPLAY",
+   "start": "2026-12-27T23:00:00.000Z",
    "competition": null,
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -4223,11 +4013,11 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "TV Lux|2026-12-28T00:01:00.000Z|TV Lux Sport|Le Direct",
-   "home": "TV Lux Sport",
-   "away": "Le Direct",
-   "channel": "TV Lux",
-   "start": "2026-12-28T00:01:00.000Z",
+   "id": "Télésud|2026-12-27T23:45:00.000Z|Jenny sans frein|S01E02",
+   "home": "Jenny sans frein",
+   "away": "S01E02",
+   "channel": "Télésud",
+   "start": "2026-12-27T23:45:00.000Z",
    "competition": null,
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -4243,12 +4033,12 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "TV Lux|2026-12-28T01:01:00.000Z|TV Lux Sport|Le Direct",
-   "home": "TV Lux Sport",
-   "away": "Le Direct",
-   "channel": "TV Lux",
-   "start": "2026-12-28T01:01:00.000Z",
-   "competition": null,
+   "id": "OLPLAY|2026-12-28T01:00:00.000Z|Arkema Première Ligue | Lyon|Fleury",
+   "home": "Arkema Première Ligue | Lyon",
+   "away": "Fleury",
+   "channel": "OLPLAY",
+   "start": "2026-12-28T01:00:00.000Z",
+   "competition": "Ligue 2",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -4263,32 +4053,32 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "DAZN 2|2026-12-28T01:05:00.000Z|Dallas Cowboys|Jacksonville Jaguars",
-   "home": "Dallas Cowboys",
-   "away": "Jacksonville Jaguars",
-   "channel": "DAZN 2",
-   "start": "2026-12-28T01:05:00.000Z",
-   "competition": null,
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "ElevenSports2FR|2026-12-28T01:05:00.000Z|Dallas Cowboys|Jacksonville Jaguars",
-   "home": "Dallas Cowboys",
-   "away": "Jacksonville Jaguars",
-   "channel": "ElevenSports2FR",
-   "start": "2026-12-28T01:05:00.000Z",
-   "competition": null,
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
    "id": "Canal+ Sport 3|2026-12-28T01:10:00.000Z|Manchester United|Nottingham Forest",
    "home": "Manchester United",
    "away": "Nottingham Forest",
    "channel": "Canal+ Sport 3",
    "start": "2026-12-28T01:10:00.000Z",
    "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 2|2026-12-28T01:20:00.000Z|Dallas Cowboys|Jacksonville Jaguars",
+   "home": "Dallas Cowboys",
+   "away": "Jacksonville Jaguars",
+   "channel": "DAZN 2",
+   "start": "2026-12-28T01:20:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports2FR|2026-12-28T01:20:00.000Z|Dallas Cowboys|Jacksonville Jaguars",
+   "home": "Dallas Cowboys",
+   "away": "Jacksonville Jaguars",
+   "channel": "ElevenSports2FR",
+   "start": "2026-12-28T01:20:00.000Z",
+   "competition": null,
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -4313,21 +4103,31 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "DAZN 1|2026-12-28T01:35:00.000Z|Atalanta Bergame|Inter Milan",
+   "home": "Atalanta Bergame",
+   "away": "Inter Milan",
+   "channel": "DAZN 1",
+   "start": "2026-12-28T01:35:00.000Z",
+   "competition": "Serie A",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports1FR|2026-12-28T01:35:00.000Z|Atalanta Bergame|Inter Milan",
+   "home": "Atalanta Bergame",
+   "away": "Inter Milan",
+   "channel": "ElevenSports1FR",
+   "start": "2026-12-28T01:35:00.000Z",
+   "competition": "Serie A",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "GULLI AFRICA|2026-12-28T01:50:00.000Z|Foot 2 rue|Saison 5",
    "home": "Foot 2 rue",
    "away": "Saison 5",
    "channel": "GULLI AFRICA",
    "start": "2026-12-28T01:50:00.000Z",
-   "competition": null,
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "TV Lux|2026-12-28T02:01:00.000Z|TV Lux Sport|Le Direct",
-   "home": "TV Lux Sport",
-   "away": "Le Direct",
-   "channel": "TV Lux",
-   "start": "2026-12-28T02:01:00.000Z",
    "competition": null,
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -4353,11 +4153,31 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "TV Lux|2026-12-28T03:01:00.000Z|TV Lux Sport|Le Direct",
-   "home": "TV Lux Sport",
-   "away": "Le Direct",
-   "channel": "TV Lux",
-   "start": "2026-12-28T03:01:00.000Z",
+   "id": "OLPLAY|2026-12-28T03:00:00.000Z|Coupe de France | Lyon|Nancy",
+   "home": "Coupe de France | Lyon",
+   "away": "Nancy",
+   "channel": "OLPLAY",
+   "start": "2026-12-28T03:00:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 1|2026-12-28T03:30:00.000Z|Inter Milan|Naples",
+   "home": "Inter Milan",
+   "away": "Naples",
+   "channel": "DAZN 1",
+   "start": "2026-12-28T03:30:00.000Z",
+   "competition": "Serie A",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports1FR|2026-12-28T03:30:00.000Z|Inter Milan|Naples",
+   "home": "Inter Milan",
+   "away": "Naples",
+   "channel": "ElevenSports1FR",
+   "start": "2026-12-28T03:30:00.000Z",
    "competition": null,
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -4389,16 +4209,6 @@
    "channel": "Ligue 1+",
    "start": "2026-12-28T04:00:00.000Z",
    "competition": "Ligue 1",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "TV Lux|2026-12-28T04:01:00.000Z|TV Lux Sport|Le Direct",
-   "home": "TV Lux Sport",
-   "away": "Le Direct",
-   "channel": "TV Lux",
-   "start": "2026-12-28T04:01:00.000Z",
-   "competition": null,
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -4453,6 +4263,16 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "OLPLAY|2026-12-28T05:30:00.000Z|Arkema Première Ligue | Lyon|Fleury",
+   "home": "Arkema Première Ligue | Lyon",
+   "away": "Fleury",
+   "channel": "OLPLAY",
+   "start": "2026-12-28T05:30:00.000Z",
+   "competition": "Ligue 2",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "Canal+ Sport 2|2026-12-28T05:46:00.000Z|Leipzig|Borussia Dortmund",
    "home": "Leipzig",
    "away": "Borussia Dortmund",
@@ -4473,12 +4293,42 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "DAZN 1|2026-12-28T06:00:00.000Z|Athletic Bilbao|Real Madrid",
+   "home": "Athletic Bilbao",
+   "away": "Real Madrid",
+   "channel": "DAZN 1",
+   "start": "2026-12-28T06:00:00.000Z",
+   "competition": "Liga",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports1FR|2026-12-28T06:00:00.000Z|Athletic Bilbao|Real Madrid",
+   "home": "Athletic Bilbao",
+   "away": "Real Madrid",
+   "channel": "ElevenSports1FR",
+   "start": "2026-12-28T06:00:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "NickJr|2026-12-28T06:08:00.000Z|Ruben & Cie (Mystère à la ferme|Le jeu de dames géant) S4",
    "home": "Ruben & Cie (Mystère à la ferme",
    "away": "Le jeu de dames géant) S4",
    "channel": "NickJr",
    "start": "2026-12-28T06:08:00.000Z",
    "competition": "CAN",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Foot|2026-12-28T06:29:00.000Z|Premier League | Manchester United|Nottingham Forest",
+   "home": "Premier League | Manchester United",
+   "away": "Nottingham Forest",
+   "channel": "Canal+ Foot",
+   "start": "2026-12-28T06:29:00.000Z",
+   "competition": "Premier League",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -4533,6 +4383,26 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "DAZN 1|2026-12-28T07:45:00.000Z|Côme|Juventus Turin",
+   "home": "Côme",
+   "away": "Juventus Turin",
+   "channel": "DAZN 1",
+   "start": "2026-12-28T07:45:00.000Z",
+   "competition": "Serie A",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports1FR|2026-12-28T07:45:00.000Z|Como|Juventus Turin",
+   "home": "Como",
+   "away": "Juventus Turin",
+   "channel": "ElevenSports1FR",
+   "start": "2026-12-28T07:45:00.000Z",
+   "competition": "Serie A",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "Canal+ Sport 1|2026-12-28T07:49:00.000Z|Werder Brême|Mönchengladbach",
    "home": "Werder Brême",
    "away": "Mönchengladbach",
@@ -4543,11 +4413,11 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "TV Lux|2026-12-28T08:01:00.000Z|TV Lux Sport|Le Direct",
-   "home": "TV Lux Sport",
-   "away": "Le Direct",
-   "channel": "TV Lux",
-   "start": "2026-12-28T08:01:00.000Z",
+   "id": "OLPLAY|2026-12-28T08:00:00.000Z|Coupe Gambardella | Pontarlier|OL",
+   "home": "Coupe Gambardella | Pontarlier",
+   "away": "OL",
+   "channel": "OLPLAY",
+   "start": "2026-12-28T08:00:00.000Z",
    "competition": null,
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -4558,6 +4428,16 @@
    "away": "2027",
    "channel": "Evenements Sports 4K UHD",
    "start": "2026-12-28T08:12:00.000Z",
+   "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Foot|2026-12-28T08:40:00.000Z|Premier League | Coventry|Chelsea",
+   "home": "Premier League | Coventry",
+   "away": "Chelsea",
+   "channel": "Canal+ Foot",
+   "start": "2026-12-28T08:40:00.000Z",
    "competition": "Premier League",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -4603,16 +4483,6 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "TV Lux|2026-12-28T09:30:00.000Z|TV Lux Sport|Le Direct",
-   "home": "TV Lux Sport",
-   "away": "Le Direct",
-   "channel": "TV Lux",
-   "start": "2026-12-28T09:30:00.000Z",
-   "competition": null,
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
    "id": "ElevenProL1|2026-12-28T09:40:00.000Z|Courtrai|Cercle Bruges",
    "home": "Courtrai",
    "away": "Cercle Bruges",
@@ -4623,11 +4493,11 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "TV Lux|2026-12-28T10:01:00.000Z|TV Lux Sport|Le Direct",
-   "home": "TV Lux Sport",
-   "away": "Le Direct",
-   "channel": "TV Lux",
-   "start": "2026-12-28T10:01:00.000Z",
+   "id": "OLPLAY|2026-12-28T10:00:00.000Z|Championnat de France U17 | FC Chalon|OL",
+   "home": "Championnat de France U17 | FC Chalon",
+   "away": "OL",
+   "channel": "OLPLAY",
+   "start": "2026-12-28T10:00:00.000Z",
    "competition": null,
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -4673,12 +4543,42 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "Canal+ Foot|2026-12-28T10:52:00.000Z|Premier League | Fulham|Brighton & Hove Albion",
+   "home": "Premier League | Fulham",
+   "away": "Brighton & Hove Albion",
+   "channel": "Canal+ Foot",
+   "start": "2026-12-28T10:52:00.000Z",
+   "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "Evenements Sports 4K UHD|2026-12-28T10:52:00.000Z|Fulham|Brighton & Hove Albion",
    "home": "Fulham",
    "away": "Brighton & Hove Albion",
    "channel": "Evenements Sports 4K UHD",
    "start": "2026-12-28T10:52:00.000Z",
    "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 1|2026-12-28T11:00:00.000Z|FC Barcelone|Real Madrid",
+   "home": "FC Barcelone",
+   "away": "Real Madrid",
+   "channel": "DAZN 1",
+   "start": "2026-12-28T11:00:00.000Z",
+   "competition": "Liga",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports1FR|2026-12-28T11:00:00.000Z|FC Barcelone|Real Madrid",
+   "home": "FC Barcelone",
+   "away": "Real Madrid",
+   "channel": "ElevenSports1FR",
+   "start": "2026-12-28T11:00:00.000Z",
+   "competition": null,
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -4693,12 +4593,32 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "SOS DOCTEUR TV|2026-12-28T11:00:00.000Z|Il était une fois... notre Terre|Saison 1",
+   "home": "Il était une fois... notre Terre",
+   "away": "Saison 1",
+   "channel": "SOS DOCTEUR TV",
+   "start": "2026-12-28T11:00:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "Canal+ Sport 3|2026-12-28T11:02:00.000Z|Histoires de Premier League 2026|2027",
    "home": "Histoires de Premier League 2026",
    "away": "2027",
    "channel": "Canal+ Sport 3",
    "start": "2026-12-28T11:02:00.000Z",
    "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports2FR|2026-12-28T11:30:00.000Z|PSG|Lazio",
+   "home": "PSG",
+   "away": "Lazio",
+   "channel": "ElevenSports2FR",
+   "start": "2026-12-28T11:30:00.000Z",
+   "competition": "Ligue des champions",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -4723,6 +4643,36 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "OLPLAY|2026-12-28T12:00:00.000Z|Championnat de France U19 | OL|FC Metz",
+   "home": "Championnat de France U19 | OL",
+   "away": "FC Metz",
+   "channel": "OLPLAY",
+   "start": "2026-12-28T12:00:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 2|2026-12-28T12:35:00.000Z|Côme|Juventus Turin",
+   "home": "Côme",
+   "away": "Juventus Turin",
+   "channel": "DAZN 2",
+   "start": "2026-12-28T12:35:00.000Z",
+   "competition": "Serie A",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports2FR|2026-12-28T12:35:00.000Z|Como|Juventus Turin",
+   "home": "Como",
+   "away": "Juventus Turin",
+   "channel": "ElevenSports2FR",
+   "start": "2026-12-28T12:35:00.000Z",
+   "competition": "Serie A",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "Evenements Sports 4K UHD|2026-12-28T12:36:00.000Z|Histoires de Premier League 2026|2027",
    "home": "Histoires de Premier League 2026",
    "away": "2027",
@@ -4739,6 +4689,16 @@
    "channel": "Ligue 1+",
    "start": "2026-12-28T13:00:00.000Z",
    "competition": "Ligue 1",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Foot|2026-12-28T13:05:00.000Z|Premier League | Newcastle|Manchester City",
+   "home": "Premier League | Newcastle",
+   "away": "Manchester City",
+   "channel": "Canal+ Foot",
+   "start": "2026-12-28T13:05:00.000Z",
+   "competition": "Premier League",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -4768,6 +4728,26 @@
    "away": "Union Saint-Gilloise",
    "channel": "ElevenProL1",
    "start": "2026-12-28T14:20:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 1|2026-12-28T14:30:00.000Z|Athletic Bilbao|Real Madrid",
+   "home": "Athletic Bilbao",
+   "away": "Real Madrid",
+   "channel": "DAZN 1",
+   "start": "2026-12-28T14:30:00.000Z",
+   "competition": "Liga",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports1FR|2026-12-28T14:30:00.000Z|Athletic Bilbao|Real Madrid",
+   "home": "Athletic Bilbao",
+   "away": "Real Madrid",
+   "channel": "ElevenSports1FR",
+   "start": "2026-12-28T14:30:00.000Z",
    "competition": null,
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -4803,22 +4783,22 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "TV Lux|2026-12-28T15:01:00.000Z|TV Lux Sport|Le Direct",
-   "home": "TV Lux Sport",
-   "away": "Le Direct",
-   "channel": "TV Lux",
-   "start": "2026-12-28T15:01:00.000Z",
-   "competition": null,
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
    "id": "Canal+ Sport 1|2026-12-28T15:11:00.000Z|Castellon|Grenade",
    "home": "Castellon",
    "away": "Grenade",
    "channel": "Canal+ Sport 1",
    "start": "2026-12-28T15:11:00.000Z",
    "competition": "Liga",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Foot|2026-12-28T15:16:00.000Z|Premier League | Crystal Palace|Arsenal",
+   "home": "Premier League | Crystal Palace",
+   "away": "Arsenal",
+   "channel": "Canal+ Foot",
+   "start": "2026-12-28T15:16:00.000Z",
+   "competition": "Premier League",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -4833,6 +4813,16 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "Télésud|2026-12-28T15:33:00.000Z|Jenny sans frein|S01E02",
+   "home": "Jenny sans frein",
+   "away": "S01E02",
+   "channel": "Télésud",
+   "start": "2026-12-28T15:33:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "Canal+ Sport 3|2026-12-28T15:36:00.000Z|Crystal Palace|Arsenal",
    "home": "Crystal Palace",
    "away": "Arsenal",
@@ -4843,12 +4833,22 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "TV Lux|2026-12-28T16:01:00.000Z|TV Lux Sport|Le Direct",
-   "home": "TV Lux Sport",
-   "away": "Le Direct",
-   "channel": "TV Lux",
-   "start": "2026-12-28T16:01:00.000Z",
-   "competition": null,
+   "id": "DAZN 1|2026-12-28T16:15:00.000Z|Côme|Juventus Turin",
+   "home": "Côme",
+   "away": "Juventus Turin",
+   "channel": "DAZN 1",
+   "start": "2026-12-28T16:15:00.000Z",
+   "competition": "Serie A",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports1FR|2026-12-28T16:15:00.000Z|Como|Juventus Turin",
+   "home": "Como",
+   "away": "Juventus Turin",
+   "channel": "ElevenSports1FR",
+   "start": "2026-12-28T16:15:00.000Z",
+   "competition": "Serie A",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -4873,16 +4873,6 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
-   "id": "Canal+ Foot|2026-12-28T17:00:00.000Z|Histoires de Premier League|S06E24",
-   "home": "Histoires de Premier League",
-   "away": "S06E24",
-   "channel": "Canal+ Foot",
-   "start": "2026-12-28T17:00:00.000Z",
-   "competition": "Premier League",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
    "id": "Evenements Sports 4K UHD|2026-12-28T17:00:00.000Z|Histoires de Premier League 2026|2027",
    "home": "Histoires de Premier League 2026",
    "away": "2027",
@@ -4903,11 +4893,31 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "OLPLAY|2026-12-28T17:00:00.000Z|Ligue des champions féminine | Arsenal|Lyon",
+   "home": "Ligue des champions féminine | Arsenal",
+   "away": "Lyon",
+   "channel": "OLPLAY",
+   "start": "2026-12-28T17:00:00.000Z",
+   "competition": "Ligue des champions",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "Canal+ Sport 3|2026-12-28T17:23:00.000Z|Histoires de Premier League 2026|2027",
    "home": "Histoires de Premier League 2026",
    "away": "2027",
    "channel": "Canal+ Sport 3",
    "start": "2026-12-28T17:23:00.000Z",
+   "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Foot|2026-12-28T17:28:00.000Z|Premier League | Hull City|Liverpool",
+   "home": "Premier League | Hull City",
+   "away": "Liverpool",
+   "channel": "Canal+ Foot",
+   "start": "2026-12-28T17:28:00.000Z",
    "competition": "Premier League",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -4953,6 +4963,36 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "DAZN 1|2026-12-28T19:30:00.000Z|FC Barcelone|Real Madrid",
+   "home": "FC Barcelone",
+   "away": "Real Madrid",
+   "channel": "DAZN 1",
+   "start": "2026-12-28T19:30:00.000Z",
+   "competition": "Liga",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports1FR|2026-12-28T19:30:00.000Z|FC Barcelone|Real Madrid",
+   "home": "FC Barcelone",
+   "away": "Real Madrid",
+   "channel": "ElevenSports1FR",
+   "start": "2026-12-28T19:30:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "OLPLAY|2026-12-28T19:30:00.000Z|Ligue des champions féminine | Lyon|Hacken",
+   "home": "Ligue des champions féminine | Lyon",
+   "away": "Hacken",
+   "channel": "OLPLAY",
+   "start": "2026-12-28T19:30:00.000Z",
+   "competition": "Ligue des champions",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "Canal+ Sport 3|2026-12-28T19:37:00.000Z|Histoires de Premier League 2026|2027",
    "home": "Histoires de Premier League 2026",
    "away": "2027",
@@ -4969,6 +5009,16 @@
    "channel": "NickJr",
    "start": "2026-12-28T19:51:00.000Z",
    "competition": "CAN",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports2FR|2026-12-28T20:05:00.000Z|PSG|Lazio",
+   "home": "PSG",
+   "away": "Lazio",
+   "channel": "ElevenSports2FR",
+   "start": "2026-12-28T20:05:00.000Z",
+   "competition": "Ligue des champions",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -4993,12 +5043,32 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "DAZN 2|2026-12-28T21:05:00.000Z|Côme|Juventus Turin",
+   "home": "Côme",
+   "away": "Juventus Turin",
+   "channel": "DAZN 2",
+   "start": "2026-12-28T21:05:00.000Z",
+   "competition": "Serie A",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "ElevenProL1|2026-12-28T21:05:00.000Z|Racing Genk|Lommel",
    "home": "Racing Genk",
    "away": "Lommel",
    "channel": "ElevenProL1",
    "start": "2026-12-28T21:05:00.000Z",
    "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports2FR|2026-12-28T21:05:00.000Z|Como|Juventus Turin",
+   "home": "Como",
+   "away": "Juventus Turin",
+   "channel": "ElevenSports2FR",
+   "start": "2026-12-28T21:05:00.000Z",
+   "competition": "Serie A",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -5049,16 +5119,6 @@
    "channel": "CANAL+ PREMIERE CENTRE",
    "start": "2026-12-28T22:03:00.000Z",
    "competition": "Coupe du monde",
-   "source_name": "xmltvfr.fr",
-   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
-  },
-  {
-   "id": "Canal+ Foot|2026-12-28T22:25:00.000Z|Cityzen Pep|S01E01",
-   "home": "Cityzen Pep",
-   "away": "S01E01",
-   "channel": "Canal+ Foot",
-   "start": "2026-12-28T22:25:00.000Z",
-   "competition": "Premier League",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -7143,6 +7203,26 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "PickxPlusSports1F.be|2026-12-31T05:00:00.000Z|Paris Saint-Germain|Manchester City",
+   "home": "Paris Saint-Germain",
+   "away": "Manchester City",
+   "channel": "PickxPlusSports1F.be",
+   "start": "2026-12-31T05:00:00.000Z",
+   "competition": "Ligue des champions",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "PickxPlusSports1N.be|2026-12-31T05:00:00.000Z|Paris Saint-Germain|Manchester City",
+   "home": "Paris Saint-Germain",
+   "away": "Manchester City",
+   "channel": "PickxPlusSports1N.be",
+   "start": "2026-12-31T05:00:00.000Z",
+   "competition": "Ligue des champions",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "CBMT|2026-12-31T05:30:00.000Z|Murdoch Mysteries|Home for the Holidays",
    "home": "Murdoch Mysteries",
    "away": "Home for the Holidays",
@@ -7209,6 +7289,26 @@
    "channel": "Canal+ Sport 3",
    "start": "2026-12-31T06:34:00.000Z",
    "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "PickxPlusSports1F.be|2026-12-31T06:55:00.000Z|AEK Athènes|Real Madrid",
+   "home": "AEK Athènes",
+   "away": "Real Madrid",
+   "channel": "PickxPlusSports1F.be",
+   "start": "2026-12-31T06:55:00.000Z",
+   "competition": "Ligue des champions",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "PickxPlusSports1N.be|2026-12-31T06:55:00.000Z|AEK Athene|Real Madrid",
+   "home": "AEK Athene",
+   "away": "Real Madrid",
+   "channel": "PickxPlusSports1N.be",
+   "start": "2026-12-31T06:55:00.000Z",
+   "competition": "Ligue des champions",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -7313,6 +7413,26 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "PickxPlusSports1F.be|2026-12-31T08:55:00.000Z|Paris Saint-Germain|Manchester City",
+   "home": "Paris Saint-Germain",
+   "away": "Manchester City",
+   "channel": "PickxPlusSports1F.be",
+   "start": "2026-12-31T08:55:00.000Z",
+   "competition": "Ligue des champions",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "PickxPlusSports1N.be|2026-12-31T08:55:00.000Z|Paris Saint-Germain|Manchester City",
+   "home": "Paris Saint-Germain",
+   "away": "Manchester City",
+   "channel": "PickxPlusSports1N.be",
+   "start": "2026-12-31T08:55:00.000Z",
+   "competition": "Ligue des champions",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "ElevenProL1|2026-12-31T09:40:00.000Z|Racing Genk|Lommel",
    "home": "Racing Genk",
    "away": "Lommel",
@@ -7329,6 +7449,26 @@
    "channel": "Canal+ Sport 1",
    "start": "2026-12-31T10:08:00.000Z",
    "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "PickxPlusSports1F.be|2026-12-31T10:55:00.000Z|AEK Athènes|Real Madrid",
+   "home": "AEK Athènes",
+   "away": "Real Madrid",
+   "channel": "PickxPlusSports1F.be",
+   "start": "2026-12-31T10:55:00.000Z",
+   "competition": "Ligue des champions",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "PickxPlusSports1N.be|2026-12-31T10:55:00.000Z|AEK Athene|Real Madrid",
+   "home": "AEK Athene",
+   "away": "Real Madrid",
+   "channel": "PickxPlusSports1N.be",
+   "start": "2026-12-31T10:55:00.000Z",
+   "competition": "Ligue des champions",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -7683,6 +7823,16 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "Sport+|2026-12-31T21:31:00.000Z|Histoires de Premier League 2025|2026",
+   "home": "Histoires de Premier League 2025",
+   "away": "2026",
+   "channel": "Sport+",
+   "start": "2026-12-31T21:31:00.000Z",
+   "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "DAZN 2|2026-12-31T21:55:00.000Z|Frosinone|Inter Milan",
    "home": "Frosinone",
    "away": "Inter Milan",
@@ -7743,12 +7893,32 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "PickxPlusSports1F.be|2026-12-31T22:35:00.000Z|Danemark U21|Belgique U21",
+   "home": "Danemark U21",
+   "away": "Belgique U21",
+   "channel": "PickxPlusSports1F.be",
+   "start": "2026-12-31T22:35:00.000Z",
+   "competition": "Euro",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "GULLI AFRICA|2026-12-31T22:50:00.000Z|Foot GO|Saison 1",
    "home": "Foot GO",
    "away": "Saison 1",
    "channel": "GULLI AFRICA",
    "start": "2026-12-31T22:50:00.000Z",
    "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Sport 3|2026-12-31T23:13:00.000Z|Histoires de Premier League 2026|2027",
+   "home": "Histoires de Premier League 2026",
+   "away": "2027",
+   "channel": "Canal+ Sport 3",
+   "start": "2026-12-31T23:13:00.000Z",
+   "competition": "Premier League",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -7763,11 +7933,31 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "Canal+ Sport 2|2027-01-01T00:30:00.000Z|Bayern Munich|Werder Brême",
+   "home": "Bayern Munich",
+   "away": "Werder Brême",
+   "channel": "Canal+ Sport 2",
+   "start": "2027-01-01T00:30:00.000Z",
+   "competition": "Bundesliga",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "ElevenProL1|2027-01-01T00:30:00.000Z|OH Louvain|Westerlo",
    "home": "OH Louvain",
    "away": "Westerlo",
    "channel": "ElevenProL1",
    "start": "2027-01-01T00:30:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 1|2027-01-01T01:15:00.000Z|Cincinnati Bengals|Baltimore Ravens",
+   "home": "Cincinnati Bengals",
+   "away": "Baltimore Ravens",
+   "channel": "DAZN 1",
+   "start": "2027-01-01T01:15:00.000Z",
    "competition": null,
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
@@ -7783,12 +7973,42 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "GULLI AFRICA|2027-01-01T01:30:00.000Z|Foot 2 rue|Saison 4",
+   "home": "Foot 2 rue",
+   "away": "Saison 4",
+   "channel": "GULLI AFRICA",
+   "start": "2027-01-01T01:30:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "GULLI AFRICA|2027-01-01T01:50:00.000Z|Foot 2 rue|Saison 4",
+   "home": "Foot 2 rue",
+   "away": "Saison 4",
+   "channel": "GULLI AFRICA",
+   "start": "2027-01-01T01:50:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "ElevenProL1|2027-01-01T02:45:00.000Z|Standard de Liège|Union Saint-Gilloise",
    "home": "Standard de Liège",
    "away": "Union Saint-Gilloise",
    "channel": "ElevenProL1",
    "start": "2027-01-01T02:45:00.000Z",
    "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Sport 3|2027-01-01T03:25:00.000Z|Tottenham|Brighton & Hove Albion",
+   "home": "Tottenham",
+   "away": "Brighton & Hove Albion",
+   "channel": "Canal+ Sport 3",
+   "start": "2027-01-01T03:25:00.000Z",
+   "competition": "Ligue des champions",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -7813,12 +8033,62 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "Canal+ Sport 3|2027-01-01T05:11:00.000Z|Histoires de Premier League 2026|2027",
+   "home": "Histoires de Premier League 2026",
+   "away": "2027",
+   "channel": "Canal+ Sport 3",
+   "start": "2027-01-01T05:11:00.000Z",
+   "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Family Centre|2027-01-01T05:23:00.000Z|frénésie de la forêt|Saison 1",
+   "home": "frénésie de la forêt",
+   "away": "Saison 1",
+   "channel": "Canal+ Family Centre",
+   "start": "2027-01-01T05:23:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 1|2027-01-01T06:00:00.000Z|Côme|Juventus Turin",
+   "home": "Côme",
+   "away": "Juventus Turin",
+   "channel": "DAZN 1",
+   "start": "2027-01-01T06:00:00.000Z",
+   "competition": "Serie A",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "ElevenSports1FR|2027-01-01T06:00:00.000Z|Como|Juventus Turin",
    "home": "Como",
    "away": "Juventus Turin",
    "channel": "ElevenSports1FR",
    "start": "2027-01-01T06:00:00.000Z",
    "competition": "Serie A",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Sport 3|2027-01-01T06:13:00.000Z|Crystal Palace|Bournemouth",
+   "home": "Crystal Palace",
+   "away": "Bournemouth",
+   "channel": "Canal+ Sport 3",
+   "start": "2027-01-01T06:13:00.000Z",
+   "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Family Ouest|2027-01-01T06:23:00.000Z|frénésie de la forêt|Saison 1",
+   "home": "frénésie de la forêt",
+   "away": "Saison 1",
+   "channel": "Canal+ Family Ouest",
+   "start": "2027-01-01T06:23:00.000Z",
+   "competition": null,
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -7833,12 +8103,32 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "Canal+ Sport 1|2027-01-01T07:36:00.000Z|Maghreb de Fès|Horoya",
+   "home": "Maghreb de Fès",
+   "away": "Horoya",
+   "channel": "Canal+ Sport 1",
+   "start": "2027-01-01T07:36:00.000Z",
+   "competition": "Ligue des champions",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "Lucky Jack|2027-01-01T07:53:00.000Z|World Cup of Poker|S01E04",
    "home": "World Cup of Poker",
    "away": "S01E04",
    "channel": "Lucky Jack",
    "start": "2027-01-01T07:53:00.000Z",
    "competition": "Coupe du monde",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 1|2027-01-01T07:55:00.000Z|Frosinone|Inter Milan",
+   "home": "Frosinone",
+   "away": "Inter Milan",
+   "channel": "DAZN 1",
+   "start": "2027-01-01T07:55:00.000Z",
+   "competition": "Serie A",
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
@@ -7863,11 +8153,341 @@
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
   },
   {
+   "id": "Canal+ Sport 3|2027-01-01T09:44:00.000Z|Histoires de Premier League 2026|2027",
+   "home": "Histoires de Premier League 2026",
+   "away": "2027",
+   "channel": "Canal+ Sport 3",
+   "start": "2027-01-01T09:44:00.000Z",
+   "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
    "id": "blue Zoom fr|2027-01-01T10:00:00.000Z|Aston Villa|Liverpool FC",
    "home": "Aston Villa",
    "away": "Liverpool FC",
    "channel": "blue Zoom fr",
    "start": "2027-01-01T10:00:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Sport 2|2027-01-01T10:03:00.000Z|Bayern Munich|Werder Brême",
+   "home": "Bayern Munich",
+   "away": "Werder Brême",
+   "channel": "Canal+ Sport 2",
+   "start": "2027-01-01T10:03:00.000Z",
+   "competition": "Bundesliga",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Sport 3|2027-01-01T10:15:00.000Z|Histoires de Premier League 2026|2027",
+   "home": "Histoires de Premier League 2026",
+   "away": "2027",
+   "channel": "Canal+ Sport 3",
+   "start": "2027-01-01T10:15:00.000Z",
+   "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Lucky Jack|2027-01-01T11:07:00.000Z|World Cup of Poker|S01E06",
+   "home": "World Cup of Poker",
+   "away": "S01E06",
+   "channel": "Lucky Jack",
+   "start": "2027-01-01T11:07:00.000Z",
+   "competition": "Coupe du monde",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 1|2027-01-01T11:35:00.000Z|Elche|Real Madrid",
+   "home": "Elche",
+   "away": "Real Madrid",
+   "channel": "DAZN 1",
+   "start": "2027-01-01T11:35:00.000Z",
+   "competition": "Liga",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports1FR|2027-01-01T11:35:00.000Z|Elche|Real Madrid",
+   "home": "Elche",
+   "away": "Real Madrid",
+   "channel": "ElevenSports1FR",
+   "start": "2027-01-01T11:35:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Sport 2|2027-01-01T11:45:00.000Z|Rennes|Monaco",
+   "home": "Rennes",
+   "away": "Monaco",
+   "channel": "Canal+ Sport 2",
+   "start": "2027-01-01T11:45:00.000Z",
+   "competition": "Ligue 1",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Lucky Jack|2027-01-01T11:57:00.000Z|World Cup of Poker|S01E03",
+   "home": "World Cup of Poker",
+   "away": "S01E03",
+   "channel": "Lucky Jack",
+   "start": "2027-01-01T11:57:00.000Z",
+   "competition": "Coupe du monde",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "blue Zoom fr|2027-01-01T12:00:00.000Z|FC Barcelone|Paris Saint-Germain",
+   "home": "FC Barcelone",
+   "away": "Paris Saint-Germain",
+   "channel": "blue Zoom fr",
+   "start": "2027-01-01T12:00:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Foot|2027-01-01T12:19:00.000Z|Back 2 Back|Paris dans la légende",
+   "home": "Back 2 Back",
+   "away": "Paris dans la légende",
+   "channel": "Canal+ Foot",
+   "start": "2027-01-01T12:19:00.000Z",
+   "competition": "Ligue des champions",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Evenements Sports 4K UHD|2027-01-01T12:19:00.000Z|Back 2 Back|Paris dans la légende",
+   "home": "Back 2 Back",
+   "away": "Paris dans la légende",
+   "channel": "Evenements Sports 4K UHD",
+   "start": "2027-01-01T12:19:00.000Z",
+   "competition": "Ligue des champions",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 2|2027-01-01T12:25:00.000Z|FC Barcelone|Real Madrid",
+   "home": "FC Barcelone",
+   "away": "Real Madrid",
+   "channel": "DAZN 2",
+   "start": "2027-01-01T12:25:00.000Z",
+   "competition": "Liga",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports2FR|2027-01-01T12:25:00.000Z|FC Barcelone|Real Madrid",
+   "home": "FC Barcelone",
+   "away": "Real Madrid",
+   "channel": "ElevenSports2FR",
+   "start": "2027-01-01T12:25:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Sport+|2027-01-01T13:38:00.000Z|Manchester City|Paris-SG",
+   "home": "Manchester City",
+   "away": "Paris-SG",
+   "channel": "Sport+",
+   "start": "2027-01-01T13:38:00.000Z",
+   "competition": "Ligue des champions",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Sport 1|2027-01-01T13:41:00.000Z|Histoires de Premier League 2026|2027",
+   "home": "Histoires de Premier League 2026",
+   "away": "2027",
+   "channel": "Canal+ Sport 1",
+   "start": "2027-01-01T13:41:00.000Z",
+   "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Evenements Sports 4K UHD|2027-01-01T13:41:00.000Z|Manchester City|Paris-SG",
+   "home": "Manchester City",
+   "away": "Paris-SG",
+   "channel": "Evenements Sports 4K UHD",
+   "start": "2027-01-01T13:41:00.000Z",
+   "competition": "Ligue des champions",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Sport 3|2027-01-01T13:45:00.000Z|Manchester United|Sunderland",
+   "home": "Manchester United",
+   "away": "Sunderland",
+   "channel": "Canal+ Sport 3",
+   "start": "2027-01-01T13:45:00.000Z",
+   "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 1|2027-01-01T13:55:00.000Z|Côme|Juventus Turin",
+   "home": "Côme",
+   "away": "Juventus Turin",
+   "channel": "DAZN 1",
+   "start": "2027-01-01T13:55:00.000Z",
+   "competition": "Serie A",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports1FR|2027-01-01T13:55:00.000Z|Como|Juventus Turin",
+   "home": "Como",
+   "away": "Juventus Turin",
+   "channel": "ElevenSports1FR",
+   "start": "2027-01-01T13:55:00.000Z",
+   "competition": "Serie A",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "beIN SPORTS 1|2027-01-01T14:30:00.000Z|Bayer Leverkusen|Eintracht Francfort",
+   "home": "Bayer Leverkusen",
+   "away": "Eintracht Francfort",
+   "channel": "beIN SPORTS 1",
+   "start": "2027-01-01T14:30:00.000Z",
+   "competition": "Bundesliga",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Sport 1|2027-01-01T14:58:00.000Z|Paris-SG|Paris FC",
+   "home": "Paris-SG",
+   "away": "Paris FC",
+   "channel": "Canal+ Sport 1",
+   "start": "2027-01-01T14:58:00.000Z",
+   "competition": "Ligue 1",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Sport+|2027-01-01T15:20:00.000Z|Paris-SG|FC Barcelone",
+   "home": "Paris-SG",
+   "away": "FC Barcelone",
+   "channel": "Sport+",
+   "start": "2027-01-01T15:20:00.000Z",
+   "competition": "Ligue des champions",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Evenements Sports 4K UHD|2027-01-01T15:26:00.000Z|Paris-SG|FC Barcelone",
+   "home": "Paris-SG",
+   "away": "FC Barcelone",
+   "channel": "Evenements Sports 4K UHD",
+   "start": "2027-01-01T15:26:00.000Z",
+   "competition": "Ligue des champions",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 1|2027-01-01T15:50:00.000Z|Frosinone|Inter Milan",
+   "home": "Frosinone",
+   "away": "Inter Milan",
+   "channel": "DAZN 1",
+   "start": "2027-01-01T15:50:00.000Z",
+   "competition": "Serie A",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports1FR|2027-01-01T15:50:00.000Z|Frosinone|Inter Milan",
+   "home": "Frosinone",
+   "away": "Inter Milan",
+   "channel": "ElevenSports1FR",
+   "start": "2027-01-01T15:50:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Sport 360|2027-01-01T16:28:00.000Z|Strikers|S01E04",
+   "home": "Strikers",
+   "away": "S01E04",
+   "channel": "Canal+ Sport 360",
+   "start": "2027-01-01T16:28:00.000Z",
+   "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Sport 3|2027-01-01T16:33:00.000Z|Ipswich Town|Chelsea",
+   "home": "Ipswich Town",
+   "away": "Chelsea",
+   "channel": "Canal+ Sport 3",
+   "start": "2027-01-01T16:33:00.000Z",
+   "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenProL1|2027-01-01T16:35:00.000Z|Courtrai|Cercle Bruges",
+   "home": "Courtrai",
+   "away": "Cercle Bruges",
+   "channel": "ElevenProL1",
+   "start": "2027-01-01T16:35:00.000Z",
+   "competition": null,
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Sport 2|2027-01-01T16:53:00.000Z|Histoires de Premier League 2026|2027",
+   "home": "Histoires de Premier League 2026",
+   "away": "2027",
+   "channel": "Canal+ Sport 2",
+   "start": "2027-01-01T16:53:00.000Z",
+   "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Sport 1|2027-01-01T17:18:00.000Z|Bayern Munich|Paderborn",
+   "home": "Bayern Munich",
+   "away": "Paderborn",
+   "channel": "Canal+ Sport 1",
+   "start": "2027-01-01T17:18:00.000Z",
+   "competition": "Bundesliga",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "Canal+ Sport 1|2027-01-01T18:56:00.000Z|Histoires de Premier League 2026|2027",
+   "home": "Histoires de Premier League 2026",
+   "away": "2027",
+   "channel": "Canal+ Sport 1",
+   "start": "2027-01-01T18:56:00.000Z",
+   "competition": "Premier League",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "DAZN 1|2027-01-01T19:30:00.000Z|Elche|Real Madrid",
+   "home": "Elche",
+   "away": "Real Madrid",
+   "channel": "DAZN 1",
+   "start": "2027-01-01T19:30:00.000Z",
+   "competition": "Liga",
+   "source_name": "xmltvfr.fr",
+   "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
+  },
+  {
+   "id": "ElevenSports1FR|2027-01-01T19:30:00.000Z|Elche|Real Madrid",
+   "home": "Elche",
+   "away": "Real Madrid",
+   "channel": "ElevenSports1FR",
+   "start": "2027-01-01T19:30:00.000Z",
    "competition": null,
    "source_name": "xmltvfr.fr",
    "source_url": "https://xmltvfr.fr/xmltv/xmltv.zip"
